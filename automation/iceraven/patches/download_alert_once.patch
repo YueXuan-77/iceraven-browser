@@ -1,0 +1,12 @@
+diff --git a/components/feature/downloads/src/main/java/mozilla/components/feature/downloads/DownloadNotification.kt b/components/feature/downloads/src/main/java/mozilla/components/feature/downloads/DownloadNotification.kt
+index 1cd7cdf..bdec1b3 100644
+--- a/components/feature/downloads/src/main/java/mozilla/components/feature/downloads/DownloadNotification.kt
++++ b/components/feature/downloads/src/main/java/mozilla/components/feature/downloads/DownloadNotification.kt
+@@ -76,6 +76,7 @@ internal object DownloadNotification {
+             .setStyle(NotificationCompat.InboxStyle().addLine(summaryLine1).addLine(summaryLine2))
+             .setGroup(NOTIFICATION_GROUP_KEY)
+             .setGroupSummary(true)
++            .setOnlyAlertOnce(true)
+             .setPriority(NotificationCompat.PRIORITY_HIGH)
+             .build()
+     }
